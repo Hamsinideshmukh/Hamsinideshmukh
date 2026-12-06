@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINK">
+  <a href="https://github.com/Hamsinideshmukh">
     <img src="banner.svg" alt="Hi there! I'm Hamsini." width="100%" />
   </a>
 </p>
